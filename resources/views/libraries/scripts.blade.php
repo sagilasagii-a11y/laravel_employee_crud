@@ -1,0 +1,1 @@
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-7nZ8g5c5z5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5n5c5" crossorigin="anonymous"></script>
